@@ -1,11 +1,11 @@
 {
-  "version": "0.1.0",
-  "notes": "Lintel 0.1.0 — ochiq beta",
-  "pub_date": "2026-12-03T16:13:11Z",
-  "platforms": {
-    "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTcHBKODZtbWp3d3loVTJZZzNyRTN5VGxMdkRzQzlWVGphWXBkRUVPSTRETTlYQkZWNzlxay8zQ2ZXZVBTZE9PUThGcGdSUFB5Y0RJOVQ4c2E5MG1ETDF4VDA1bjNlbEFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzE0MzU4CWZpbGU6TGludGVsXzAuMS4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuMApwOHh2ZVVhZERQVG5sY3FUM3JLWEFmTXB2dVA0ZVkzWlh0YWlVbFBHRWdXcGd2cjNtcElhTkhhUnVUWnNMWWxwVmJYcjR0L2c0V0x6UGs0dWNEdlpBQT09Cg==",
-      "url": "https://raw.githubusercontent.com/oqildev/lintel-releases/main/releases/v0.1.0/Lintel_0.1.0_x64-setup.exe"
-    }
-  }
+    "version":  "0.1.1",
+    "notes":  "Yangi logotip, yangilangan Sozlamalar oynasi, matn tuzatishlari. New logo, redesigned Settings, text fixes.",
+    "pub_date":  "2026-12-04T07:31:19Z",
+    "platforms":  {
+                      "windows-x86_64":  {
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTcHBKODZtbWp3dzZtSi84Sy9laDZVTDdWR0Q3TU9RMElNQ2FwczlGWDNJNTFSWTJJRkgrOE1PV04yQ0pleDNOZXJjV0RQd280MjZqYzFvT1BCNVJwazgvck5pN0hjT2c4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzY5NDc4CWZpbGU6TGludGVsXzAuMS4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuMQphYXhmTHM0aXhPbFIrelA3WFVGaCtpUU5oNnRjcit4NlFtcDVST3R1T1NsL05TOUxKRFgrT0tZVzFobjc0TXhqRHd5RFYxdGNXcTMwSGhlQ09XQ2pBUT09Cg==",
+                                             "url":  "https://raw.githubusercontent.com/oqildev/lintel-releases/main/releases/v0.1.1/Lintel_0.1.1_x64-setup.exe"
+                                         }
+                  }
 }
