@@ -1,11 +1,11 @@
 {
-    "version":  "0.1.1",
-    "notes":  "Yangi logotip, yangilangan Sozlamalar oynasi, matn tuzatishlari. New logo, redesigned Settings, text fixes.",
-    "pub_date":  "2026-12-04T07:31:19Z",
+    "version":  "0.1.2",
+    "notes":  "Vidjetlar va Ko\u0027rinish sahifalari yangilandi, yangi urg\u0027u ranglari, AI sarfi grafigi. New Widgets and Appearance pages, accent colors, AI spending chart.",
+    "pub_date":  "2026-12-04T08:09:25Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTcHBKODZtbWp3dzZtSi84Sy9laDZVTDdWR0Q3TU9RMElNQ2FwczlGWDNJNTFSWTJJRkgrOE1PV04yQ0pleDNOZXJjV0RQd280MjZqYzFvT1BCNVJwazgvck5pN0hjT2c4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzY5NDc4CWZpbGU6TGludGVsXzAuMS4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuMQphYXhmTHM0aXhPbFIrelA3WFVGaCtpUU5oNnRjcit4NlFtcDVST3R1T1NsL05TOUxKRFgrT0tZVzFobjc0TXhqRHd5RFYxdGNXcTMwSGhlQ09XQ2pBUT09Cg==",
-                                             "url":  "https://raw.githubusercontent.com/oqildev/lintel-releases/main/releases/v0.1.1/Lintel_0.1.1_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTcHBKODZtbWp3dyt0VjV5YWFZMHcrMDIvOFQ3enhOQWZXaGxoRzJ5d1hrZXp5Rm1TZ2xYSmd3R0RVeWhhcEdsdUYrMHhiRmx5dXlUYzE2QkVXZDNOQjkrNm1qUHNqRmdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzcxNzY1CWZpbGU6TGludGVsXzAuMS4yX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuMgoyM3pkY2s4djRUV1Q2YStvNCtpNTFBOElBSHpHcGR4ZzNyUHcxdmV6OHFOWFlDWmVZZ1h6N0E1VGpEdDQ3UzVqcVFVeUN3TCttZFJIWFY5UHZqSEdBZz09Cg==",
+                                             "url":  "https://raw.githubusercontent.com/oqildev/lintel-releases/main/releases/v0.1.2/Lintel_0.1.2_x64-setup.exe"
                                          }
                   }
 }
